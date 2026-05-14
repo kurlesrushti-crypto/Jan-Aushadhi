@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Primary Backgrounds -->
+    <color name="bg_main">#020617</color> <!-- Pure Black/Deep Slate -->
+    <color name="bg_secondary">#1C2541</color> <!-- Deep Navy Card -->
+    <color name="bg_surface">#1A1A1A</color> <!-- elevated -->
+
+    <!-- Typography -->
+    <color name="text_primary">#7FFFD4</color> <!-- Aquamarine Blue -->
+    <color name="text_secondary">#A0A0A0</color>
+    <color name="text_muted">#6B7280</color>
+
+    <!-- Accents & Buttons (Soft Medical Teal Green) -->
+    <color name="brand_navy">#4CAF9A</color>
+    <color name="action_navy">#3E8E7E</color>
+    <color name="brand_teal">#4CAF9A</color>
+    <color name="border_slate">#2A2A2A</color>
+
+    <!-- Compatibility Aliases -->
+    <color name="white">#1C2541</color> <!-- Cards that hardcode white become Navy -->
+    <color name="black">#000000</color>
+    <color name="deep_slate">#7FFFD4</color> <!-- App name in toolbar -->
+
+    <!-- Accent alias -->
+    <color name="teal_accent">#4CAF9A</color>
+    <color name="aquamarine_blue">#4CAF9A</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="status_success_text">#6FCF97</color>
+    <color name="status_danger_text">#FF6B6B</color>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Mode Modern Medical Palette -->
+    <color name="bg_main">#F5F7FA</color>
+    <color name="bg_secondary">#FFFFFF</color>
+    <color name="bg_surface">#E2E8F0</color>
+
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+
+    <!-- Primary Brand (Professional Medical Blue) -->
+    <color name="brand_navy">#0061A4</color>
+    <color name="action_navy">#004A7D</color>
+    <color name="brand_teal">#4CAF9A</color>
+    <color name="aquamarine_blue">#0061A4</color>
+    <color name="border_slate">#E2E8F0</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="deep_slate">#1C1C1E</color>
+    <color name="teal_accent">#4CAF9A</color>
+    <color name="sky_blue">#0EA5E9</color>
+
+    <!-- Status Colors -->
+    <color name="status_success_text">#166534</color>
+    <color name="status_danger_text">#991B1B</color>
+
+    <!-- Legacy compatibility -->
+    <color name="slate_400">#94A3B8</color>
+    <color name="slate_300">#CBD5E1</color>
+</resources>

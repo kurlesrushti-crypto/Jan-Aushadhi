@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.JanAushadhiFinder" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Backgrounds (Slate 950) -->
+        <item name="android:windowBackground">@color/bg_main</item>
+
+        <!-- Card / Surface (Deep Navy) -->
+        <item name="colorSurface">@color/bg_secondary</item>
+        <item name="colorSurfaceVariant">@color/bg_surface</item>
+        <item name="colorOutlineVariant">#2A2A2A</item>
+
+        <!-- Typography -->
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <!-- Accent Colors (Teal for Dark Mode primary) -->
+        <item name="colorPrimary">@color/teal_accent</item>
+        <item name="colorOnPrimary">@color/deep_slate</item> <!-- Black in Dark mode -->
+
+        <item name="colorSecondary">@color/action_navy</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/bg_main</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

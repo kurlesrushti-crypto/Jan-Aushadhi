@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Jan-Aushadhi Finder</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_stores">Stores</string>
+    <string name="nav_savings">Savings</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_open">Open Navigation</string>
+    <string name="nav_close">Close Navigation</string>
+
+    <!-- Store Locator -->
+    <string name="store_delhi">Jan Aushadhi Kendra - Delhi</string>
+    <string name="addr_delhi">Connaught Place, New Delhi</string>
+    <string name="store_mumbai">PMBJK - Mumbai</string>
+    <string name="addr_mumbai">Andheri West, Mumbai</string>
+    <string name="store_kolkata">Jan Aushadhi - Kolkata</string>
+    <string name="addr_kolkata">Salt Lake City, Kolkata</string>
+    <string name="store_chennai">PMBJK - Chennai</string>
+    <string name="addr_chennai">T. Nagar, Chennai</string>
+</resources>
